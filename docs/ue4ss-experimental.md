@@ -10,9 +10,10 @@ This guide covers installing **UE4SS Experimental** for *Main Sequence* (Steam A
    ```
 3. Extract the file (for example **UE4SS_v4.0.0-86-g5ae7451e.zip**) and then enter that directory and you will see the following:
 
-| :--- |
-| `dwmapi.dll` |
-| `/ue4ss` |
+```
+dwmapi.dll
+/ue4ss
+```
 
 4. In the Steam Client, right click on Main Sequence and select properties, then Select **Installed Files**, and select the **Browse** button.
 
