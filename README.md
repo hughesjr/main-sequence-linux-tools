@@ -23,3 +23,23 @@ mkdir -p "$HOME/.local/bin"
 chmod +x scripts/ms-link.sh scripts/ms-backup.sh
 ln -sf "$(pwd)/scripts/ms-link.sh" "$HOME/.local/bin/ms-link.sh"
 ln -sf "$(pwd)/scripts/ms-backup.sh" "$HOME/.local/bin/ms-backup.sh"
+
+## Directory Layout
+
+Running `./install.sh` creates the symlinks and base directories (safe to re-run):
+
+| Path | Purpose |
+| :--- | :--- |
+| `~/.local/bin/ms-link.sh` | Symlink to `scripts/ms-link.sh` |
+| `~/.local/bin/ms-backup.sh` | Symlink to `scripts/ms-backup.sh` |
+| `~/.local/state/main-sequence/` | XDG state/runtime directory |
+| `~/.local/share/main-sequence/backups/` | XDG backup archive directory |
+| `~/Games/MainSequence/backups/` | Game-adjacent backup directory |
+| `~/Games/MainSequence/designs/` | Ship/design files |
+| `~/Games/MainSequence/downloads/` | Downloaded archives (e.g., mods, UE4SS) |
+| `~/Games/MainSequence/mods/` | Extracted mods managed/linked for the game |
+
+## Modding / UE4SS Experimental
+
+If you plan to run Unreal Engine mods with *Main Sequence* under Proton, see the step-by-step guide in [docs/ue4ss-experimental.md](docs/ue4ss-experimental.md).
+

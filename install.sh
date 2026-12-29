@@ -7,13 +7,20 @@ SCRIPTS_DIR="${REPO_DIR}/scripts"
 BIN_DIR="${XDG_BIN_HOME:-${HOME}/.local/bin}"
 STATE_DIR="${XDG_STATE_HOME:-${HOME}/.local/state}/main-sequence"
 BACKUP_DIR="${XDG_DATA_HOME:-${HOME}/.local/share}/main-sequence/backups"
+GAME_DIR="${MAIN_SEQ_DIR:-${HOME}/Games/MainSequence}"
+GAME_DIRS=(
+  "${GAME_DIR}/backups"
+  "${GAME_DIR}/designs"
+  "${GAME_DIR}/downloads"
+  "${GAME_DIR}/mods"
+)
 
 usage() {
   cat <<'EOF'
 Usage: ./install.sh [--uninstall] [--dry-run]
 
 Installs ms-link.sh and ms-backup.sh symlinks into ~/.local/bin and
-ensures XDG state/backup directories exist.
+ensures XDG and ~/Games/MainSequence directories exist.
 EOF
 }
 
@@ -51,7 +58,7 @@ if [[ "$UNINSTALL" -eq 1 ]]; then
   exit 0
 fi
 
-run mkdir -p "$BIN_DIR" "$STATE_DIR" "$BACKUP_DIR"
+run mkdir -p "$BIN_DIR" "$STATE_DIR" "$BACKUP_DIR" "${GAME_DIRS[@]}"
 
 for name in "${SCRIPTS[@]}"; do
   src="${SCRIPTS_DIR}/${name}"
