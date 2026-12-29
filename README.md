@@ -23,6 +23,7 @@ mkdir -p "$HOME/.local/bin"
 chmod +x scripts/ms-link.sh scripts/ms-backup.sh
 ln -sf "$(pwd)/scripts/ms-link.sh" "$HOME/.local/bin/ms-link.sh"
 ln -sf "$(pwd)/scripts/ms-backup.sh" "$HOME/.local/bin/ms-backup.sh"
+```
 
 ## Directory Layout
 
