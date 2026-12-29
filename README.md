@@ -45,3 +45,7 @@ Running `./install.sh` creates the symlinks and base directories (safe to re-run
 
 If you plan to run Unreal Engine mods with *Main Sequence* under Proton, see the step-by-step guide in [docs/ue4ss-experimental.md](docs/ue4ss-experimental.md).
 
+## Wiki
+
+- [Manual Nexus Mods Walkthrough (`.pak` and UE4SS)](../../wiki/Manual-Nexus-Mods-Walkthrough)
+
