@@ -1,0 +1,19 @@
+# Editor backups & swap files
+*~
+*.swp
+*.swo
+*.bak
+*.orig
+.DS_Store
+
+# Local testing / scratch output
+*.log
+*.tar.gz
+*.tgz
+*.zip
+tmp/
+.cache/
+
+# Optional local overrides (if you ever add .env / local config)
+.env
+*.local
