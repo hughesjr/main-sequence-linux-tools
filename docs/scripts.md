@@ -15,21 +15,19 @@ Usage: ms-backup.sh [backup|restore [archive]|list|clean|all]
 
 ## ms-link.sh
 
-ms-link.sh has two purposes.
-
-It creates links of ue4ss mods from inside the **~/Games/MainSequence/mods/** directory to install them in game.
-
-It creates links of **designs** you download from [Main Sequence Tools](https://mainsequence.tools/designs) place into the **~/Games/MainSequence/designs/** directory.
+- Links UE4SS mods from **~/Games/MainSequence/mods/** into the game.
+- Links Unreal pak files (`.pak`, `.utoc`, `.ucas`) from **~/Games/MainSequence/paks/** into `Content/Paks/~mods/`.
+- Links **designs** from [Main Sequence Tools](https://mainsequence.tools/designs) placed in **~/Games/MainSequence/designs/** into the game.
 
 ```
-ms-link.sh [all|mods|designs|prune]
+Usage: ms-link.sh [all|mods|paks|designs|prune]
 ```
 
 | Command | Purpose |
 | :--- | :--- |
-| mods | create links for all mods in *mods/* directory to install in ue4ss |
-| designs | create links for all *designs/* (blueprints) into the game for ships and buildings |
-| prune | check and remove any links when you remove itesm from either the *mods/* or *designs/* directories |
-| all | do all 3 items (mods/, designs, prune anything removed) |
-
+| mods | link all mods in *mods/* into ue4ss |
+| paks | link `.pak`/`.utoc`/`.ucas` files from *paks/* into `Content/Paks/~mods/` |
+| designs | link all *designs/* (blueprints) into the game for ships and buildings |
+| prune | check and remove any broken links across *mods/*, *paks/*, and *designs/* |
+| all | link *mods/*, *paks/*, and *designs/*, then prune broken links |
 

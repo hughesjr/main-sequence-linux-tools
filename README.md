@@ -39,6 +39,7 @@ Running `./install.sh` creates the symlinks and base directories (safe to re-run
 | `~/Games/MainSequence/designs/` | Ship/design files |
 | `~/Games/MainSequence/downloads/` | Downloaded archives (e.g., mods, UE4SS) |
 | `~/Games/MainSequence/mods/` | Extracted mods managed/linked for the game |
+| `~/Games/MainSequence/paks/` | Extracted pak files managed/linked for the game |
 
 ## Modding / UE4SS Experimental
 

@@ -13,6 +13,7 @@ GAME_DIRS=(
   "${GAME_DIR}/designs"
   "${GAME_DIR}/downloads"
   "${GAME_DIR}/mods"
+  "${GAME_DIR}/paks"
 )
 
 usage() {
