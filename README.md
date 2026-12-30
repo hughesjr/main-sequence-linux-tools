@@ -49,3 +49,15 @@ If you plan to run Unreal Engine mods with *Main Sequence* under Proton, see the
 
 - [Manual Nexus Mods Walkthrough (`.pak` and UE4SS)](../../wiki/)
 
+## Steam Launch Options (Required for UE4SS)
+
+If you are using UE4SS mods, Proton needs `WINEDLLOVERRIDES` set so it loads the proxy `dwmapi.dll` instead of the built-in Wine version.
+
+In Steam: **Right-click *Main Sequence* → Properties → General → Launch Options** and add:
+
+~~~text
+WINEDLLOVERRIDES="dwmapi=n,b" %command%
+~~~
+
+- Pure `.pak` mods and ship designs do not require this launch option—only UE4SS.
+- If you already run other Proton/overlay variables before `%command%`, space-separate them together in the same launch line.
