@@ -47,5 +47,5 @@ If you plan to run Unreal Engine mods with *Main Sequence* under Proton, see the
 
 ## Wiki
 
-- [Manual Nexus Mods Walkthrough (`.pak` and UE4SS)](../../wiki/Manual-Nexus-Mods-Walkthrough)
+- [Manual Nexus Mods Walkthrough (`.pak` and UE4SS)](../../wiki/)
 
